@@ -1,0 +1,1 @@
+This wiki page outlines how to configure and use the ROS 1 Bridge, enabling ROS 1 support for IHMC Open Robotics Software based projects.
